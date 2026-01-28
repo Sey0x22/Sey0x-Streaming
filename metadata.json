@@ -1,0 +1,5 @@
+{
+  "name": "Sey0x Streaming",
+  "description": "A modern streaming application inspired by Netflix using TMDB API.",
+  "requestFramePermissions": []
+}
